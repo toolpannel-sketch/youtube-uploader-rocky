@@ -20,7 +20,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9066254469:AAFLCIOhrlqoaVMMq_QEDQN-RH6fWltWTZQ")
 RENDER_TOKEN = os.getenv("RENDER_TOKEN", "rnd_nq6VdyD11LwWQbxba4l2Q7xlou7j")
-RENDER_SERVICE_ID = os.getenv("RENDER_SERVICE_ID", "")
+RENDER_SERVICE_ID = os.getenv("RENDER_SERVICE_ID", "srv-dc6shr15efls73fr89cg")
 
 CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", "")
 CLIENT_SECRET = os.getenv("GOOGLE_CLIENT_SECRET", "")
@@ -49,7 +49,7 @@ os.makedirs(TEMP_DIR, exist_ok=True)
 CLIENT_CONFIG = {
     "installed": {
         "client_id": CLIENT_ID,
-        "project_id": "green-area-516219-e1",
+        "project_id": "seismic-sentry-516318-a0",
         "auth_uri": "https://accounts.google.com/o/oauth2/auth",
         "token_uri": "https://oauth2.googleapis.com/token",
         "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
